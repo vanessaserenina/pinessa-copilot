@@ -4,6 +4,8 @@
 
 Pinessa Copilot turns customer messages and purchase orders (POs) into sales order proposals. It extracts order details, checks quantities against the original request, and suggests products from the catalogue for Sales to verify. Once Sales confirms the proposal, that same order drives stock reservations, supplier purchasing, production jobs, and deliveries. Sales, Warehouse, Purchasing, and Approvers work from a shared record of what the customer requested and what still needs to be made, bought, or shipped.
 
+[See the workspace tour](#-workspace-tour) · [Run locally](#-run-locally) · [Pilot results](#-tests-and-pilot-results)
+
 ## 🔄 Order-to-delivery workflow
 
 ### Extract, review, and confirm the customer request
